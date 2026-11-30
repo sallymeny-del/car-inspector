@@ -1,0 +1,32 @@
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#f4f7f4;color:#14201a}
+header{background:#15803d;color:#fff;padding:18px 16px;text-align:center}
+.logo{width:76px;height:76px}
+h1{margin:8px 0 0;font-size:28px}
+header p{margin:4px 0 0;opacity:.92}
+main{max-width:640px;margin:0 auto;padding:16px}
+.screen{display:none}
+.screen.active{display:block}
+.card{background:#fff;border-radius:12px;padding:16px;margin:12px 0;box-shadow:0 1px 4px rgba(0,0,0,.12)}
+button{font-family:inherit}
+.btn{display:block;width:100%;padding:12px;margin:8px 0;border:0;border-radius:10px;background:#15803d;color:#fff;font-size:17px;cursor:pointer}
+.btn.secondary{background:#e2e8f0;color:#14201a}
+.btn.danger{background:#b91c1c}
+input,select,textarea{width:100%;padding:10px;margin:6px 0 12px;border:1px solid #cbd5cb;border-radius:8px;font-size:16px;box-sizing:border-box}
+label{font-weight:600}
+.check{border:1px solid #dbe4db;border-radius:10px;padding:10px;margin:10px 0}
+.check h3{margin:0 0 4px;font-size:16px}
+.check p{margin:0 0 8px;color:#475569}
+.row{display:flex;gap:8px}
+.row button{flex:1;padding:10px;border:1px solid #cbd5cb;border-radius:8px;background:#fff;cursor:pointer}
+.row button.on-pass{background:#15803d;color:#fff;border-color:#15803d}
+.row button.on-fail{background:#b91c1c;color:#fff;border-color:#b91c1c}
+.row button.on-na{background:#475569;color:#fff;border-color:#475569}
+.note{display:none}
+.note.show{display:block}
+.verdict{font-size:20px;font-weight:700;text-align:center;padding:14px;border-radius:10px;margin:12px 0}
+.verdict.good{background:#dcfce7}
+.verdict.warn{background:#fef9c3}
+.verdict.bad{background:#fee2e2}
+.small{font-size:14px;color:#475569}
+.safety{color:#b91c1c;font-weight:700}
+.hidden{display:none!important}
