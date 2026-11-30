@@ -1,0 +1,17 @@
+{
+  "name": "Car Inspector",
+  "short_name": "Car Inspector",
+  "description": "Pre-drive vehicle inspection checklist.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#15803d",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
