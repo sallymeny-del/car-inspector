@@ -1,5 +1,5 @@
 const CACHE = "car-inspector-v1";
-const FILES = ["/", "/index.html", "/manifest.json", "/icon.svg", "/app.js"];
+const FILES = ["/", "/index.html", "/manifest.json", "/icon.svg", "/app.js", "/styles.css"];
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)));
   self.skipWaiting();
